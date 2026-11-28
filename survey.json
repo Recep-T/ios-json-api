@@ -1,46 +1,73 @@
 {
   "active": true,
-  "survey_id": "isra_roadmap_v4",
+  "survey_id": "isra_roadmap_v5",
   "show_delay": 7000,
   "questions": [
     {
       "id": "q1",
       "type": "stars",
-      "tr": "Merhaba, ben Recep, Isra App’i yapan mühendisim. Bu uygulama sizler için %100 reklamsızdır, dolayısıyla sizin desteğinize ihtiyacım var. Bu destekler, uygulamamızın daha çok kişiye ulaşması için pazarlama ve reklam çalışmalarında kullanılacaktır. Bu anket hem deneyiminizi ölçmemi sağlayacak hem de sonunda isterseniz Buy Me a Coffee veya PayPal ile destek olmanıza olanak tanıyacaktır. Teşekkürler! \n\nŞu ana kadar Isra deneyiminiz nasıl?",
-      "en": "Hi, I'm Recep, the engineer who built Isra App. This app is 100% ad-free for you, so I really need your support. Your contributions will be used for marketing and promotion to help the app reach more people. This survey helps me understand your experience and, if you'd like, you can support the project via Buy Me a Coffee or PayPal at the end. Thank you! \n\nHow is your Isra experience so far?"
+      "en": "How are you enjoying Isra?",
+      "tr": "Isra'dan ne kadar memnunsun?",
+      "de": "Wie gefällt dir Isra?",
+      "es": "¿Qué te parece Isra?",
+      "kg": "Isra сизге кандай жагып жатат?"
     },
     {
       "id": "q2",
       "type": "choice",
-      "tr": "Isra'yı bir arkadaşına önerir misin?",
-      "en": "Would you recommend Isra to a friend?",
-      "options": ["Definitely", "Maybe", "Not really"]
+      "en": "What do you open Isra for most?",
+      "tr": "Isra'yı en çok ne için açıyorsun?",
+      "de": "Wofür öffnest du Isra am häufigsten?",
+      "es": "¿Para qué abres Isra más a menudo?",
+      "kg": "Isra'ны көбүнчө эмне үчүн ачасыз?",
+      "options": ["Prayer times & adhan", "Quran", "Dhikr & duas", "Qibla", "Halal places"],
+      "options_i18n": {
+        "tr": ["Namaz vakitleri ve ezan", "Kur'an", "Zikir ve dualar", "Kıble", "Helal mekânlar"],
+        "de": ["Gebetszeiten & Adhan", "Koran", "Dhikr & Bittgebete", "Qibla", "Halal-Orte"],
+        "es": ["Horarios de oración y adhan", "Corán", "Dhikr y duas", "Qibla", "Lugares halal"],
+        "kg": ["Намаз убактылары жана азан", "Куран", "Зикир жана дубалар", "Кыбыла", "Халал жайлар"]
+      }
     },
     {
       "id": "q3",
       "type": "choice",
-      "tr": "Isra'yı diğer uygulamalardan ayıran şey ne?",
-      "en": "What makes Isra different from other prayer apps for you?",
-      "options": [
-        "100% ad-free",
-        "Halal store deals",
-        "Tesbihat & daily duas",
-        "Masjid events",
-        "Simple & fast design"
-      ]
+      "en": "Have you had any problem with prayer notifications?",
+      "tr": "Namaz bildirimlerinde sorun yaşadın mı?",
+      "de": "Hattest du Probleme mit den Gebetsbenachrichtigungen?",
+      "es": "¿Has tenido problemas con las notificaciones de oración?",
+      "kg": "Намаз эскертмелеринде көйгөй болдубу?",
+      "options": ["No problems", "Sometimes late or missing", "Wrong prayer times", "I don't use them"],
+      "options_i18n": {
+        "tr": ["Sorun yok", "Bazen geç geliyor veya gelmiyor", "Vakitler yanlış", "Kullanmıyorum"],
+        "de": ["Keine Probleme", "Manchmal verspätet oder gar nicht", "Falsche Gebetszeiten", "Ich nutze sie nicht"],
+        "es": ["Sin problemas", "A veces llegan tarde o no llegan", "Horarios incorrectos", "No las uso"],
+        "kg": ["Көйгөй жок", "Кээде кечигет же келбейт", "Намаз убактылары туура эмес", "Колдонбойм"]
+      }
     },
     {
       "id": "q4",
       "type": "choice",
-      "tr": "Yakınında Isra indirimi sunan bir halal market veya restoran olsaydı kullanır mıydın?",
-      "en": "Would you use Isra to get discounts at halal stores and restaurants near you?",
-      "options": ["Yes, definitely", "Maybe", "No"]
+      "en": "Which one would you pay $1/month for?",
+      "tr": "Aylık 1$ için hangisine ödeme yapardın?",
+      "de": "Wofür würdest du 1 $ pro Monat bezahlen?",
+      "es": "¿Por cuál pagarías 1 $ al mes?",
+      "kg": "Айына 1$ кайсынысы үчүн төлөмөксүз?",
+      "options": ["Quran audio & memorization", "Habit tracker", "More widgets & themes", "Halal discounts", "I wouldn't pay"],
+      "options_i18n": {
+        "tr": ["Sesli Kur'an ve ezber", "Alışkanlık takibi", "Daha fazla widget ve tema", "Helal indirimleri", "Ödemezdim"],
+        "de": ["Koran-Audio & Auswendiglernen", "Gewohnheits-Tracker", "Mehr Widgets & Designs", "Halal-Rabatte", "Ich würde nicht bezahlen"],
+        "es": ["Audio del Corán y memorización", "Seguimiento de hábitos", "Más widgets y temas", "Descuentos halal", "No pagaría"],
+        "kg": ["Куран аудиосу жана жаттоо", "Адаттарды көзөмөлдөө", "Көбүрөөк виджет жана темалар", "Халал арзандатуулар", "Төлөмөк эмесмин"]
+      }
     },
     {
       "id": "q5",
       "type": "text",
-      "tr": "Isra'da seni en çok zorlayan veya eksik bulduğun şey ne?",
-      "en": "What is the most frustrating or missing thing in Isra for you?"
+      "en": "What else would you like to see in Isra?",
+      "tr": "Isra'da daha ne olmasını isterdin?",
+      "de": "Was würdest du dir noch in Isra wünschen?",
+      "es": "¿Qué más te gustaría ver en Isra?",
+      "kg": "Isra'да дагы эмне болушун каалайсыз?"
     }
   ]
 }
