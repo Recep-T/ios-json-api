@@ -250,5 +250,33 @@
     "long_en": "Your smile to your brother is charity.\n\nTirmidhi 1956",
     "long_tr": "Kardeşinin yüzüne tebessüm etmen sadakadır.\n\nTirmidhi 1956",
     "long_uz": "Birodaringning yuziga tabassum qilishing sadaqadir.\n\nTirmidhi 1956"
+  },
+  {
+    "id": 11,
+    "image_url": "https://raw.githubusercontent.com/Recep-T/ios-json-api/main/src/assets/card_katran.jpg",
+    "button_enabled": true,
+    "button_url": "https://risalahonline.com/the-short-words/the-sixth-word",
+    "button_label_en": "Sixth Word",
+    "button_label_tr": "6. Söz",
+    "button_label_de": "Das 6. Wort",
+    "button_label_es": "Sexta Palabra",
+    "button_label_kg": "6-Сөз",
+    "button_label_uz": "6-So‘z",
+    "theme_en": "Verse",
+    "theme_tr": "Âyet",
+    "theme_de": "Vers",
+    "theme_es": "Versículo",
+    "theme_kg": "Аят",
+    "theme_uz": "Oyat",
+    "title_en": "At-Tawbah 9:111",
+    "title_tr": "Tevbe Sûresi, 111. Âyet",
+    "title_de": "At-Tauba 9:111",
+    "title_es": "At-Tawba 9:111",
+    "title_kg": "Тообо 9:111",
+    "title_uz": "Tavba 9:111",
+    "short_en": "God has bought from the believers their selves and their possessions in exchange for Paradise.",
+    "short_tr": "Allah, karşılık olarak cenneti verip müminlerden canlarını ve mallarını satın almıştır.",
+    "long_en": "إِنَّ اللّهَ اشْتَرَى مِنَ الْمُؤْمِنِينَ أَنفُسَهُمْ وَأَمْوَالَهُم بِأَنَّ لَهُمُ الجَنَّةَ\n\nGod has bought from the believers their selves and their possessions in exchange for Paradise.\n\nQur’an 9:111",
+    "long_tr": "إِنَّ اللّهَ اشْتَرَى مِنَ الْمُؤْمِنِينَ أَنفُسَهُمْ وَأَمْوَالَهُم بِأَنَّ لَهُمُ الجَنَّةَ\n\nAllah, karşılık olarak cenneti verip müminlerden canlarını ve mallarını satın almıştır.\n\nTevbe Sûresi, 9:111"
   }
 ]
