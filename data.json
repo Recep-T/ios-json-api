@@ -220,7 +220,7 @@
   {
     "id": 11,
     "image_url": "https://raw.githubusercontent.com/Recep-T/ios-json-api/main/src/assets/card_katran.jpg",
-    "button_enabled": false,
+    "button_enabled": true,
     "button_url": "https://risalahonline.com/the-short-words/the-sixth-word",
     "button_label_en": "Sixth Word",
     "button_label_tr": "6. Söz",
