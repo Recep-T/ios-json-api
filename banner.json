@@ -1,8 +1,9 @@
+
 {
-  "active": false,
-  "message_tr": "Avrupa saat değişimi nedeniyle vakitler farklı olabilir. Geri bildirim: taylanhanr@gmail.com",
-  "message_en": "Times may differ due to the Europe clock change. Feedback: taylanhanr@gmail.com",
-  "message_de": "Zeiten können wegen der Zeitumstellung in Europa abweichen. Feedback: taylanhanr@gmail.com",
-  "message_es": "Los horarios pueden variar por el cambio de hora en Europa. Feedback: taylanhanr@gmail.com",
-  "message_kg": "Европадагы убакыт өзгөрүүсүнөн убактылар айырмаланышы мүмкүн. Пикир: taylanhanr@gmail.com"
+  "active": true,
+  "message_tr": "Allah'ım! Receb ve Şaban aylarını hakkımızda mübarek kıl ve bizi Ramazan'a ulaştır.",
+  "message_en": "O Allah! Bless the months of Rajab and Sha'ban for us, and allow us to reach Ramadan.",
+  "message_de": "O Allah! Segne die Monate Radschab und Scha'ban für uns und lass uns den Ramadan erreichen.",
+  "message_es": "¡Oh Allah! Bendice para nosotros los meses de Rayab y Sha'ban, y permítenos llegar al Ramadán.",
+  "message_kg": "Оо Аллахым! Ражаб жана Шаабан айларын биз үчүн берекелүү кыл жана бизди Рамазанга жеткир."
 }
