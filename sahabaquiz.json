@@ -1,6 +1,10 @@
 [
   {
     "tr": ["Hz. Ali (r.a.) Peygamberimizin nesi olur?", "Amcasının oğlu", "Kardeşi", "Dayısı", "Torunu"],
-    "en": ["How was Ali (r.a.) related to the Prophet ﷺ?", "His cousin", "His brother", "His uncle", "His grandson"]
+    "en": ["How was Ali (r.a.) related to the Prophet ﷺ?", "His cousin", "His brother", "His uncle", "His grandson"],
+    "de": ["Wie war Ali (r.a.) mit dem Propheten ﷺ verwandt?", "Sein Cousin", "Sein Bruder", "Sein Onkel", "Sein Enkel"],
+    "es": ["¿Qué parentesco tenía Ali (r.a.) con el Profeta ﷺ?", "Su primo", "Su hermano", "Su tío", "Su nieto"],
+    "kg": ["Али (р.а.) Пайгамбарыбыздын ﷺ эмнеси болот?", "Атасынын бир тууганынын уулу", "Бир тууганы", "Таякеси", "Небереси"],
+    "uz": ["Ali (r.a.) Payg‘ambarimizga ﷺ kim bo‘ladi?", "Amakisining o‘g‘li", "Ukasi", "Tog‘asi", "Nevarasi"]
   }
 ]

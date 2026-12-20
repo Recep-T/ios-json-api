@@ -1,6 +1,10 @@
 [
   {
     "tr": ["Müslümanlar namaz kılarken hangi yöne döner?", "Kâbe", "Güneş", "Medine", "Kudüs"],
-    "en": ["Which direction do Muslims face when they pray?", "The Kaaba", "The sun", "Madinah", "Jerusalem"]
+    "en": ["Which direction do Muslims face when they pray?", "The Kaaba", "The sun", "Madinah", "Jerusalem"],
+    "de": ["In welche Richtung beten Muslime?", "Zur Kaaba", "Zur Sonne", "Nach Medina", "Nach Jerusalem"],
+    "es": ["¿Hacia dónde se orientan los musulmanes al rezar?", "La Kaaba", "El sol", "Medina", "Jerusalén"],
+    "kg": ["Мусулмандар намазда кайсы тарапка жүздөнүшөт?", "Кааба", "Күн", "Мадина", "Иерусалим"],
+    "uz": ["Musulmonlar namozda qaysi tomonga yuzlanadi?", "Ka’ba", "Quyosh", "Madina", "Quddus"]
   }
 ]
